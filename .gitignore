@@ -1,0 +1,12 @@
+# Ignore dataset folders
+cell_image/
+data/
+
+# Ignore model checkpoints
+*.pth
+*.pt
+runs/
+
+# Ignore Jupyter Checkpoints & Cache
+.ipynb_checkpoints/
+__pycache__/
